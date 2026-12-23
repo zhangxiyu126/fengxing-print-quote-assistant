@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec.bak
+
+# 运行时生成的真实工价与客户参数，避免误提交
+工价表.json
+修改工价表.json
+上次参数.json
+*.已合并.bak
+*.xlsx
+*.xls
+*.xlsm
