@@ -30,7 +30,7 @@
 
 ### 方式一：下载绿色版（推荐业务使用）
 
-前往 [Releases](https://github.com/zhangxiyu126/fengxing-print-quote-assistant/releases) 下载最新 `风行印务印刷报价小秘书_v1.9.36_绿色版.zip`，解压后双击 exe 即可运行，无需安装 Python。
+前往 [Releases](https://github.com/zhangxiyu126/fengxing-print-quote-assistant/releases) 下载最新 `Fengxing-Print-Quote-Assistant_v1.9.36_Win64.zip`，解压后双击 exe 即可运行，无需安装 Python。
 
 > 绿色版附带的 `工价表.json` 为**出厂示例工价**。首次使用请通过「工价参数设置」按贵司实际价格修改，并点击「保存默认工价」。
 
